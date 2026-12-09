@@ -4352,11 +4352,11 @@ exports.BattlePokedex = {
         name: "Lickitung",
         types: ["Normal"],
         baseStats: {
-            hp: 90,
-            atk: 55,
-            def: 75,
+            hp: 100,
+            atk: 65,
+            def: 85,
             spa: 60,
-            spd: 75,
+            spd: 85,
             spe: 30
         },
         abilities: {
@@ -18633,7 +18633,7 @@ exports.BattlePokedex = {
             hp: 105,
             atk: 30,
             def: 105,
-            spa: 140,
+            spa: 120,
             spd: 105,
             spe: 55
         },
