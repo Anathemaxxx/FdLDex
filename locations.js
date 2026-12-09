@@ -1328,7 +1328,7 @@ exports.BattleLocationdex = {
         landslot11:"klefki",
         landslot12:"klefki",
         redslot1:"gourgeistsuper",
-        redslot2:"gourgeistsmall",
+        redslot2:"gourgeistkalos",
         redslot3:"meganium",
         redslot4:"florges",
         redslot5:"aromatisse",
